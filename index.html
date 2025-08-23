@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WA Link Generator</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="images/wa.ico">
+</head>
+<body>
+  <div class="container">
+      <div class="header">
+          <h2>WA Link Generator</h2>
+          <button class="mode-switch" onclick="toggleMode()">🌙</button>
+      </div>
+
+      <input type="text" id="nomor" placeholder="Masukkan nomor 08xxx">
+      <input type="text" id="pesan" placeholder="Pesan (opsional)">
+      <button onclick="ubahAppAbsent()">Buka WA</button>
+  </div>
+
+  <!-- Footer credit -->
+  <footer>
+      Dibuat oleh <strong>Zulhan Prastyo</strong> — Tool ini bisa saja menghasilkan link yang tidak valid.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
